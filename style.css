@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "Recursive";
+  font-weight: 300 1000;
+  font-display: swap;
+  src: url("fonts/recursive.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light dark;
+  --background: #fbfbfa;
+  --text: #1c1f1f;
+  --muted: #626968;
+  --line: #dfe2e1;
+  --accent: #1f7078;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #151717;
+    --text: #e6e9e8;
+    --muted: #98a09f;
+    --line: #2d3131;
+    --accent: #7cc4c8;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 48px 24px;
+  background: var(--background);
+  color: var(--text);
+  font: 17px/1.5 "Recursive", system-ui, sans-serif;
+}
+
+main {
+  display: grid;
+  gap: 56px;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 28px;
+}
+
+header img {
+  display: block;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+header p,
+.projects span {
+  color: var(--muted);
+  text-wrap: balance;
+}
+
+h2 {
+  padding-bottom: 12px;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.projects {
+  padding: 0;
+  list-style: none;
+}
+
+.projects li {
+  border-top: 1px solid var(--line);
+}
+
+.projects li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.projects a {
+  display: block;
+  padding: 18px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.projects span {
+  display: block;
+}
+
+.projects strong {
+  display: block;
+  font-size: 21px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.projects a:hover strong,
+nav a {
+  color: var(--accent);
+}
+
+.projects a:hover strong,
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  padding: 8px 0;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
